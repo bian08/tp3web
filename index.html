@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css" />
+    <title>TP Final - Último día de trabajo</title>
+
+    <style>
+        nav.split-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 20px;
+            gap: 15px;
+        }
+
+        nav .nav-brand h3 {
+            font-size: 1.25rem;
+            margin: 0;
+            white-space: nowrap;
+        }
+
+        nav .collapsible {
+            flex: 1;
+            min-width: 0;
+        }
+
+        nav ul.inline {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: nowrap;
+            gap: 12px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul.inline li {
+            margin: 0;
+        }
+
+        nav ul.inline li a {
+            font-size: 0.95rem;
+            padding: 8px 2px;
+            white-space: nowrap;
+        }
+
+        /* Imágenes del proyecto */
+        .imagen-proyecto {
+            display: block;
+            width: 75%;
+            max-width: 650px;
+            height: auto;
+            margin: 25px auto;
+            border: 2px solid #333;
+            border-radius: 5px;
+        }
+
+        .imagen-diagrama {
+            display: block;
+            width: 90%;
+            max-width: 850px;
+            height: auto;
+            margin: 25px auto;
+            border: 2px solid #333;
+            border-radius: 5px;
+        }
+
+        dialog.sd .sd-close {
+            background: transparent !important;
+            border-color: #fff !important;
+            box-shadow: none !important;
+        }
+
+        body {
+            background-color: #b99a80;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="paper container">
+
+        <!-- NAVBAR -->
+        <nav class="border split-nav">
+            <div class="nav-brand">
+                <h3>Último día de trabajo</h3>
+            </div>
+
+            <div class="collapsible">
+                <ul class="inline">
+                    <li><a href="#seccion-1">El Proyecto</a></li>
+                    <li><a href="#seccion-2">Aventura Gráfica</a></li>
+                    <li><a href="#seccion-3">Juego Interactivo</a></li>
+                    <li><a href="#seccion-4">Proceso de producción</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- SECCIÓN 1 -->
+        <div id="seccion-1" class="section">
+            <h2>Sobre el Proyecto</h2>
+
+            <p>
+                <strong>Último día de trabajo</strong> es un proyecto interactivo
+                sobre la temática de sobrevivir a una jornada laboral caótica,
+                desarrollado para la materia Programación para Medios Interactivos
+                orientada a las Tecnologías Web (Comisión 3). A través de dos propuestas
+                lúdicas ambientadas en una cafetería, el proyecto aborda con humor las
+                situaciones de tensión, las exigencias y los imprevistos de una jornada laboral.
+            </p>
+
+            <div class="row">
+                <div class="col sm-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">Integrantes</h4>
+                            <p class="card-text">
+                                Gianella Piccinelli (90907/4) &amp; Bianca Berruet (127521/1).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col sm-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">Tecnologías</h4>
+                            <p class="card-text">
+                                Desarrollado en JavaScript con p5.js (Programación Orientada a
+                                Objetos y máquinas de estados) y maquetado con PaperCSS.
+                                Se utilizaron recursos gráficos, sonido e interacción para
+                                construir las dos experiencias.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: AVENTURA GRÁFICA -->
+        <div id="seccion-2" class="section">
+            <h2>Etapa 1: Aventura Gráfica</h2>
+
+            <p>
+                Toma decisiones bajo presión para atender a los clientes y lograr
+                terminar el turno sin ser despedido. El protagonista llega tarde al trabajo y debe
+                resolver el pedido de un cliente exigente: un macchiato y una torta sin gluten.
+                Cada decisión modifica el desarrollo de la historia y puede conducir a
+                distintos desenlaces.
+            </p>
+
+            <img src="capturas/aventuratp.png"
+                 alt="Captura de la aventura gráfica"
+                 class="imagen-proyecto">
+
+            <button type="button" class="paper-btn btn-secondary"
+                data-sketch="TPfinal parte 1/index.html"
+                data-title="Etapa 1: Un Último Café">
+                Jugar Aventura Gráfica
+            </button>
+        </div>
+
+        <!-- SECCIÓN 3: JUEGO INTERACTIVO -->
+        <div id="seccion-3" class="section">
+            <h2>Etapa 2: Juego Interactivo</h2>
+
+            <p>
+                Esquiva los obstáculos y llega a la meta en este desafío de reflejos. El jugador
+                controla a un mozo que debe entregar un pedido mientras evita obstáculos y a
+                un jefe que patrulla el espacio. Para moverse se utilizan las flechas del
+                teclado o las teclas W, A, S y D. El objetivo es llegar a la entrega sin chocar;
+                si ocurre una colisión, se pierde la partida.
+            </p>
+
+            <img src="capturas/minijuegotp.jpg"
+                 alt="Captura del juego interactivo"
+                 class="imagen-proyecto">
+
+            <button type="button" class="paper-btn btn-success"
+                data-sketch="tpfinalparte2_js/index.html"
+                data-title="Etapa 2: Sobrevivir al Turno">
+                Jugar Minijuego
+            </button>
+        </div>
+
+        <!-- SECCIÓN 4: PROCESO DE PRODUCCIÓN -->
+        <div id="seccion-4" class="section">
+            <h2>Proceso de producción</h2>
+
+            <h3>Desarrollo de la aventura gráfica</h3>
+
+            <p>
+                Para la primera etapa del proyecto se diseñó una aventura gráfica
+                basada en una estructura narrativa de escenas y decisiones.
+                La historia fue organizada mediante un array de objetos que almacena
+                la información de cada escena, incluyendo sus textos, imágenes,
+                opciones disponibles y destinos correspondientes. Para planificar
+                el flujo de la historia, se realizó un diagrama con las posibles
+                decisiones y sus respectivos finales.
+            </p>
+
+            <img src="capturas/diagramatp.jpg"
+                 alt="Diagrama de decisiones de la aventura gráfica"
+                 class="imagen-diagrama">
+
+            <p>
+                A través de las interacciones del jugador, la aplicación actualiza
+                la escena actual y permite recorrer diferentes caminos narrativos.
+                También se incorporaron recursos visuales, música de fondo,
+                botones interactivos y una pantalla de créditos.
+            </p>
+
+            <h3>Desarrollo del minijuego</h3>
+
+            <p>
+                En la segunda etapa se desarrolló un videojuego utilizando
+                programación orientada a objetos. La idea era crear un juego
+                relacionado con la historia que veníamos construyendo. Por eso,
+                optamos por una propuesta en la que el jugador debe entregarle
+                el café y el postre a la cliente. Consideramos que era una buena
+                opción para continuar con la temática del proyecto.
+            </p>
+
+            <p>
+                Se implementaron diferentes clases para organizar los elementos
+                y comportamientos del juego:
+            </p>
+
+            <ul>
+                <li><strong>Juego:</strong> administra los estados, la lógica general y las interacciones.</li>
+                <li><strong>Player:</strong> controla el movimiento del personaje.</li>
+                <li><strong>Meta:</strong> representa el objetivo que debe alcanzar el jugador, en este caso, la cliente.</li>
+                <li><strong>Obstáculo:</strong> administra los elementos con los que se puede colisionar, como los muebles.</li>
+                <li><strong>Patrulla:</strong> representa al personaje que se desplaza por el escenario.</li>
+            </ul>
+
+            <p>
+                Se incorporaron sistemas de movimiento, detección de colisiones,
+                obstáculos, condiciones de victoria y derrota, música y pantallas
+                de instrucciones y créditos. Las colisiones se fueron desarrollando
+                inicialmente desde el código y, posteriormente, se incorporaron
+                los dibujos característicos del proyecto.
+            </p>
+
+            <p>
+                Como curiosidad, al presionar la tecla <strong>C</strong> se puede
+                acceder a una demostración del juego (demo). Sin embargo, esta
+                opción no permite volver atrás.
+            </p>
+
+            <p>
+                De esta manera, ambas etapas permitieron trabajar con diferentes
+                herramientas y conceptos de programación aplicados al desarrollo
+                de experiencias interactivas.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Librería de la facultad -->
+    <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+
+</body>
+</html>
