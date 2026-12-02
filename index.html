@@ -79,6 +79,40 @@
         body {
             background-color: #b99a80;
         }
+        @media (max-width: 768px) {
+    nav.split-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+    }
+
+    nav .nav-brand {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav .collapsible {
+        width: 100%;
+        min-width: 0;
+    }
+
+    nav ul.inline {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+        width: 100%;
+    }
+
+    nav ul.inline li a {
+        font-size: 0.85rem;
+        white-space: normal;
+        padding: 5px;
+    }
+}
     </style>
 </head>
 
@@ -120,7 +154,7 @@
                         <div class="card-body">
                             <h4 class="card-title">Integrantes</h4>
                             <p class="card-text">
-                                Gianella Piccinelli (90907/4) &amp; Bianca Berruet (127521/1).
+                                Gianella Piccinelli (Daniel) (90907/4) &amp; Bianca Berruet (127521/1).
                             </p>
                         </div>
                     </div>
